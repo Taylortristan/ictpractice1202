@@ -1,8 +1,8 @@
 #include<stdio.h>
 int main()
 {
-	int age; //declaring age 
-	age = 21;//initialize variable age
+	int age; 
+	age = 21;
 	float height;
 	height = 5.9;
 	char first_letter;
